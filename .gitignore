@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Scan benchmark
+*.py[cod]
+.venv/
+runs/
+comparison/
+*.pth
+*.pt
+*.pkl
+*.safetensors
